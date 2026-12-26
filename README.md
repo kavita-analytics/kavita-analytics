@@ -29,6 +29,7 @@ Passionate about transforming raw data into meaningful insights and solving real
 
 - 🛒 Blinkit Data Analysis
 - ❤️ CardioAcoustic AI – Heart Sound Classification
+- 🩺 Healthcare Dashboard Project
 - 📈 Exploratory Data Analysis (EDA)
 - 🤖 Machine Learning Projects
 
